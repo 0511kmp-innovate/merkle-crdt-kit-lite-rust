@@ -1,0 +1,17 @@
+{
+  "asitVersion": "0.8",
+  "permanentId": "005-merkle-crdt-and-hybrid-logical",
+  "repoNumber": 5,
+  "stack": "rust",
+  "edition": "lite",
+  "pipelineStages": [
+    "Canonical events",
+    "Merkle tree",
+    "CRDT merge",
+    "HLC ordering",
+    "SDK"
+  ],
+  "verificationStrategy": "Convergence/property tests; reordered/duplicate events; serialization compatibility",
+  "dagAcyclic": true,
+  "invariant": "IncorrectReuse == 0"
+}
